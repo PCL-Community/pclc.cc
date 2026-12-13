@@ -49,7 +49,7 @@ Plain Craft Launcher 2 多语言版<br />
 作者：xphost008<br />
 地址：https://github.com/PCL-Community/PCL2-Newer-Project
 
-## PCL Mac <Badge type="tip" text="开发中" />
+## PCL Mac <Badge type="caution" text="开发终止 | 已归档" />
 
 一个使用 SwiftUI 框架重写的 PCL，专为 macOS 平台打造。
 
